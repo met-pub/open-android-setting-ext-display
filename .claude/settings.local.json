@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/yingmu/Library/**)",
+      "Read(//opt/homebrew/bin/**)"
+    ]
+  }
+}
